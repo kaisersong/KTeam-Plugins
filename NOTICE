@@ -1,0 +1,9 @@
+KTeam-Plugins
+Copyright KTeam contributors
+
+The Brief and Nebula menu contracts adapt KTeam's original manifests
+(Copyright 2026 KTeam contributors, Apache-2.0). The official packages
+include independent, versioned workspace definitions.
+
+The version review package includes its compiler runtime notices in
+plugins/review/manifest.json under provider.notices.

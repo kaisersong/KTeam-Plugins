@@ -1,0 +1,81 @@
+{
+  "manifestVersion": 2,
+  "hostApi": 1,
+  "id": "kteam.nebula",
+  "name": "本体星云",
+  "version": "1.1.0",
+  "provider": {
+    "kind": "host",
+    "contract": "knowledge.nebula.v1"
+  },
+  "actions": [
+    {
+      "id": "read",
+      "operation": "knowledge_nebula",
+      "effect": "read"
+    }
+  ],
+  "contributes": {
+    "views": [
+      {
+        "id": "explore",
+        "title": "本体星云",
+        "read": "read",
+        "workspace": {
+          "kind": "graph",
+          "scenes": [
+            {
+              "title": "我的协作",
+              "mode": "people",
+              "filter": "all"
+            },
+            {
+              "title": "群内互动",
+              "mode": "people",
+              "filter": "exchange"
+            },
+            {
+              "title": "共同日程",
+              "mode": "people",
+              "filter": "calendar"
+            },
+            {
+              "title": "知识主题",
+              "mode": "topics",
+              "kinds": [
+                "topic",
+                "message",
+                "meeting",
+                "document",
+                "tag"
+              ]
+            },
+            {
+              "title": "会议脉络",
+              "mode": "topics",
+              "kinds": [
+                "topic",
+                "meeting"
+              ]
+            }
+          ],
+          "actions": [
+            "sources",
+            "snapshot"
+          ],
+          "empty": "连接工作数据，探索与你协作的同事、群消息和会议主题。也可以先打开本机快照。"
+        }
+      }
+    ],
+    "menus": [
+      {
+        "id": "explore",
+        "slot": "bot.header",
+        "title": "本体星云",
+        "icon": "orbit",
+        "view": "explore",
+        "presentation": "dialog"
+      }
+    ]
+  }
+}

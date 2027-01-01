@@ -1,0 +1,969 @@
+{
+  "manifestVersion": 2,
+  "hostApi": 1,
+  "id": "delivery.changes",
+  "name": "版本评审",
+  "version": "1.4.0",
+  "provider": {
+    "kind": "wasm",
+    "abi": 1,
+    "data": {
+      "review": [
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 17,
+          "removed": 6,
+          "file": "README.md"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 17,
+          "removed": 6,
+          "file": "README.zh-CN.md"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 52,
+          "removed": 34,
+          "file": "desktop/assist-connection.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 2,
+          "removed": 1,
+          "file": "desktop/renderer/src/components.tsx"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 9,
+          "removed": 1,
+          "file": "desktop/renderer/src/main.tsx"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 4,
+          "removed": 0,
+          "file": "desktop/renderer/src/styles.css"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 2,
+          "removed": 2,
+          "file": "package-lock.json"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 1,
+          "removed": 1,
+          "file": "package.json"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 45,
+          "removed": 0,
+          "file": "release-notes/0.20.2.md"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 58,
+          "removed": 8,
+          "file": "runtime-core/src/platform/computer-use/macos-cua-connection.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 3,
+          "removed": 3,
+          "file": "runtime-core/src/platform/computer-use/macos-task-session.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 11,
+          "removed": 8,
+          "file": "runtime-core/src/platform/runtime/context.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 1,
+          "removed": 0,
+          "file": "scripts/runtime-exports.json"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 31,
+          "removed": 0,
+          "file": "src/protocol/group-relay-status.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 17,
+          "removed": 8,
+          "file": "src/protocol/mentions.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 1,
+          "removed": 0,
+          "file": "src/protocol/work-dispatch-evidence.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 1,
+          "removed": 1,
+          "file": "src/protocol/work-recovery-view.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 56,
+          "removed": 0,
+          "file": "src/runtime/cua-catalog.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 50,
+          "removed": 7,
+          "file": "src/service/automation.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 11,
+          "removed": 4,
+          "file": "src/service/bot-messaging-relay.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 6,
+          "removed": 0,
+          "file": "src/service/collaboration.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 8,
+          "removed": 14,
+          "file": "src/service/cua-driver.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 119,
+          "removed": 0,
+          "file": "src/service/group-relay-review.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 11,
+          "removed": 4,
+          "file": "src/service/integration-settings.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 9,
+          "removed": 1,
+          "file": "src/service/root-budget.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 10,
+          "removed": 1,
+          "file": "src/service/team-store.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 1,
+          "removed": 1,
+          "file": "src/service/work-recovery.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 31,
+          "removed": 0,
+          "file": "tests/assist-connection.test.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 19,
+          "removed": 0,
+          "file": "tests/call-budgets.integration.test.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 10,
+          "removed": 0,
+          "file": "tests/conversation-updates.integration.test.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 52,
+          "removed": 0,
+          "file": "tests/cua-approval-resume.integration.test.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 182,
+          "removed": 0,
+          "file": "tests/cua-catalog.test.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 63,
+          "removed": 0,
+          "file": "tests/group-relay-review.test.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 35,
+          "removed": 5,
+          "file": "tests/master-relay-runtime.integration.test.ts"
+        },
+        {
+          "range": "0.20.1 → 0.20.2",
+          "added": 153,
+          "removed": 0,
+          "file": "tests/master-relay.integration.test.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 23,
+          "removed": 7,
+          "file": "README.md"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 23,
+          "removed": 7,
+          "file": "README.zh-CN.md"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 52,
+          "removed": 34,
+          "file": "desktop/assist-connection.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 82,
+          "removed": 0,
+          "file": "desktop/bot-plugin-api.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 15,
+          "removed": 1,
+          "file": "desktop/native-actions.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 35,
+          "removed": 0,
+          "file": "desktop/plugin-authoring.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 52,
+          "removed": 0,
+          "file": "desktop/plugin-file.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 16,
+          "removed": 0,
+          "file": "desktop/plugin-source.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 46,
+          "removed": 3,
+          "file": "desktop/renderer/src/api.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 0,
+          "removed": 15,
+          "file": "desktop/renderer/src/assistant-header-actions.tsx"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 12,
+          "removed": 0,
+          "file": "desktop/renderer/src/bot-plugin-changes.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 48,
+          "removed": 0,
+          "file": "desktop/renderer/src/bot-plugin-controls.tsx"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 159,
+          "removed": 0,
+          "file": "desktop/renderer/src/bot-plugin-header.tsx"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 117,
+          "removed": 0,
+          "file": "desktop/renderer/src/bot-plugin-settings.tsx"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 64,
+          "removed": 0,
+          "file": "desktop/renderer/src/bot-plugins.css"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 2,
+          "removed": 1,
+          "file": "desktop/renderer/src/components.tsx"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 5,
+          "removed": 3,
+          "file": "desktop/renderer/src/flows.tsx"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 53,
+          "removed": 15,
+          "file": "desktop/renderer/src/main.tsx"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 3,
+          "removed": 3,
+          "file": "desktop/renderer/src/member-profile.tsx"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 1,
+          "removed": 1,
+          "file": "desktop/renderer/src/ontology-settings.tsx"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 78,
+          "removed": 0,
+          "file": "desktop/renderer/src/plugin-guide.tsx"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 118,
+          "removed": 0,
+          "file": "desktop/renderer/src/plugin-installer.tsx"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 109,
+          "removed": 0,
+          "file": "desktop/renderer/src/plugin-settings.css"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 96,
+          "removed": 85,
+          "file": "desktop/renderer/src/plugin-settings.tsx"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 18,
+          "removed": 8,
+          "file": "desktop/renderer/src/plugins/official/brief.tsx"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 24,
+          "removed": 0,
+          "file": "desktop/renderer/src/plugins/official/index.tsx"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 0,
+          "removed": 0,
+          "file": "desktop/renderer/src/plugins/official/nebula.css"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 12,
+          "removed": 7,
+          "file": "desktop/renderer/src/plugins/official/nebula.tsx"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 118,
+          "removed": 0,
+          "file": "desktop/renderer/src/plugins/team/index.tsx"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 69,
+          "removed": 0,
+          "file": "desktop/renderer/src/plugins/team/model.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 83,
+          "removed": 0,
+          "file": "desktop/renderer/src/plugins/team/page.css"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 53,
+          "removed": 0,
+          "file": "desktop/renderer/src/plugins/team/query.tsx"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 95,
+          "removed": 0,
+          "file": "desktop/renderer/src/plugins/team/widgets.tsx"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 1,
+          "removed": 1,
+          "file": "desktop/renderer/src/settings.tsx"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 2,
+          "removed": 2,
+          "file": "desktop/renderer/src/skill-commands.tsx"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 4,
+          "removed": 0,
+          "file": "desktop/renderer/src/styles.css"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 141,
+          "removed": 0,
+          "file": "desktop/renderer/src/team-plugin-installer.tsx"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 3,
+          "removed": 2,
+          "file": "desktop/renderer/src/tool-manager.tsx"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 9,
+          "removed": 0,
+          "file": "desktop/semantic-api.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 1,
+          "removed": 1,
+          "file": "desktop/semantic-methods.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 63,
+          "removed": 0,
+          "file": "desktop/team-plugin-api.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 47,
+          "removed": 0,
+          "file": "desktop/team-plugin-guide.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 2,
+          "removed": 2,
+          "file": "package-lock.json"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 1,
+          "removed": 1,
+          "file": "package.json"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 43,
+          "removed": 0,
+          "file": "release-notes/0.20.0.md"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 51,
+          "removed": 0,
+          "file": "release-notes/0.20.1.md"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 45,
+          "removed": 0,
+          "file": "release-notes/0.20.2.md"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 30,
+          "removed": 3,
+          "file": "runtime-core/src/ai/agents/subagent-executor.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 4,
+          "removed": 0,
+          "file": "runtime-core/src/ai/runtime/agent-runtime.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 58,
+          "removed": 8,
+          "file": "runtime-core/src/platform/computer-use/macos-cua-connection.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 3,
+          "removed": 3,
+          "file": "runtime-core/src/platform/computer-use/macos-task-session.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 11,
+          "removed": 8,
+          "file": "runtime-core/src/platform/runtime/context.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 215,
+          "removed": 0,
+          "file": "scripts/check-bot-plugin-layout.mjs"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 135,
+          "removed": 0,
+          "file": "scripts/check-plugin-authoring.mjs"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 134,
+          "removed": 0,
+          "file": "scripts/check-team-plugins.mjs"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 8,
+          "removed": 0,
+          "file": "scripts/runtime-exports.json"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 38,
+          "removed": 0,
+          "file": "src/plugins/official/brief/manifest.json"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 84,
+          "removed": 0,
+          "file": "src/plugins/official/catalog.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 38,
+          "removed": 0,
+          "file": "src/plugins/official/nebula/manifest.json"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 138,
+          "removed": 0,
+          "file": "src/plugins/team/manifest.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 77,
+          "removed": 0,
+          "file": "src/protocol/bot-plugins.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 31,
+          "removed": 0,
+          "file": "src/protocol/group-relay-status.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 17,
+          "removed": 8,
+          "file": "src/protocol/mentions.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 66,
+          "removed": 0,
+          "file": "src/protocol/team-plugins.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 1,
+          "removed": 0,
+          "file": "src/protocol/work-dispatch-evidence.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 1,
+          "removed": 1,
+          "file": "src/protocol/work-recovery-view.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 56,
+          "removed": 0,
+          "file": "src/runtime/cua-catalog.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 50,
+          "removed": 7,
+          "file": "src/service/automation.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 11,
+          "removed": 4,
+          "file": "src/service/bot-messaging-relay.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 199,
+          "removed": 0,
+          "file": "src/service/bot-plugins.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 6,
+          "removed": 0,
+          "file": "src/service/collaboration.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 8,
+          "removed": 14,
+          "file": "src/service/cua-driver.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 119,
+          "removed": 0,
+          "file": "src/service/group-relay-review.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 25,
+          "removed": 4,
+          "file": "src/service/integration-settings.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 9,
+          "removed": 1,
+          "file": "src/service/root-budget.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 40,
+          "removed": 6,
+          "file": "src/service/server.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 162,
+          "removed": 0,
+          "file": "src/service/team-page-source.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 148,
+          "removed": 0,
+          "file": "src/service/team-plugins.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 10,
+          "removed": 1,
+          "file": "src/service/team-store.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 1,
+          "removed": 1,
+          "file": "src/service/work-recovery.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 31,
+          "removed": 0,
+          "file": "tests/assist-connection.test.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 150,
+          "removed": 0,
+          "file": "tests/bot-plugins.integration.test.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 72,
+          "removed": 0,
+          "file": "tests/bot-plugins.test.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 19,
+          "removed": 0,
+          "file": "tests/call-budgets.integration.test.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 10,
+          "removed": 0,
+          "file": "tests/conversation-updates.integration.test.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 52,
+          "removed": 0,
+          "file": "tests/cua-approval-resume.integration.test.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 182,
+          "removed": 0,
+          "file": "tests/cua-catalog.test.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 107,
+          "removed": 0,
+          "file": "tests/desktop-plugin-authoring.test.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 63,
+          "removed": 0,
+          "file": "tests/group-relay-review.test.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 35,
+          "removed": 5,
+          "file": "tests/master-relay-runtime.integration.test.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 153,
+          "removed": 0,
+          "file": "tests/master-relay.integration.test.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 5,
+          "removed": 4,
+          "file": "tests/product-identity-ui.test.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 196,
+          "removed": 0,
+          "file": "tests/subagent-empty-output.test.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 275,
+          "removed": 0,
+          "file": "tests/team-plugins.integration.test.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 82,
+          "removed": 0,
+          "file": "tests/team-plugins.test.ts"
+        },
+        {
+          "range": "0.19.2 → 0.20.2",
+          "added": 1,
+          "removed": 1,
+          "file": "tsconfig.json"
+        }
+      ]
+    },
+    "notices": "Blood\nMIT License\n\nCopyright (c) 2026 Anomaly\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\nUNICODE LICENSE V3\n\nCOPYRIGHT AND PERMISSION NOTICE\n\nCopyright © 1991-2026 Unicode, Inc.\n\nNOTICE TO USER: Carefully read the following legal agreement. BY\nDOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR\nSOFTWARE, YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE\nTERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT\nDOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.\n\nPermission is hereby granted, free of charge, to any person obtaining a\ncopy of data files and any associated documentation (the \"Data Files\") or\nsoftware and any associated documentation (the \"Software\") to deal in the\nData Files or Software without restriction, including without limitation\nthe rights to use, copy, modify, merge, publish, distribute, and/or sell\ncopies of the Data Files or Software, and to permit persons to whom the\nData Files or Software are furnished to do so, provided that either (a)\nthis copyright and permission notice appear with all copies of the Data\nFiles or Software, or (b) this copyright and permission notice appear in\nassociated Documentation.\n\nTHE DATA FILES AND SOFTWARE ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY\nKIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF\nTHIRD PARTY RIGHTS.\n\nIN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE\nBE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES,\nOR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,\nWHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,\nARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA\nFILES OR SOFTWARE.\n\nExcept as contained in this notice, the name of a copyright holder shall\nnot be used in advertising or otherwise to promote the sale, use or other\ndealings in these Data Files or Software without prior written\nauthorization of the copyright holder.\n"
+  },
+  "description": "在本机比较 KTeam 公开版本的文件变更，按模块、变更类型与行数筛选，整理评审记录。",
+  "contributes": {
+    "menus": [
+      {
+        "id": "review",
+        "slot": "bot.header",
+        "title": "版本评审",
+        "icon": "review",
+        "view": "review",
+        "presentation": "dialog"
+      }
+    ],
+    "views": [
+      {
+        "id": "review",
+        "title": "版本评审",
+        "columns": [
+          {
+            "id": "name",
+            "label": "文件",
+            "kind": "text"
+          },
+          {
+            "id": "area",
+            "label": "模块",
+            "kind": "tag"
+          },
+          {
+            "id": "added",
+            "label": "新增",
+            "kind": "number"
+          },
+          {
+            "id": "removed",
+            "label": "删除",
+            "kind": "number"
+          },
+          {
+            "id": "total",
+            "label": "变更行",
+            "kind": "number"
+          },
+          {
+            "id": "file",
+            "label": "相对路径",
+            "kind": "text"
+          }
+        ],
+        "sections": [
+          {
+            "kind": "note",
+            "text": "KTeam 0.20.2 · 根据公开版本之间的文本差异统计。重命名按变更后的路径归类，新增和删除行分别计数。"
+          },
+          {
+            "kind": "metric",
+            "label": "涉及文件",
+            "op": "count"
+          },
+          {
+            "kind": "metric",
+            "label": "新增行",
+            "op": "sum",
+            "field": "added"
+          },
+          {
+            "kind": "metric",
+            "label": "删除行",
+            "op": "sum",
+            "field": "removed"
+          },
+          {
+            "kind": "chart",
+            "label": "各模块变更行数",
+            "groupBy": "area",
+            "field": "total"
+          },
+          {
+            "kind": "table",
+            "label": "文件变更",
+            "fields": [
+              "name",
+              "area",
+              "added",
+              "removed",
+              "total"
+            ],
+            "filterBy": "area",
+            "sortBy": "total",
+            "descending": true
+          },
+          {
+            "kind": "checklist",
+            "label": "发布前核对",
+            "items": [
+              "复核影响最大的变更",
+              "确认失败和跳过的测试范围",
+              "验证升级与回退路径"
+            ]
+          },
+          {
+            "kind": "form",
+            "label": "评审记录",
+            "fields": [
+              {
+                "id": "verdict",
+                "label": "结论",
+                "kind": "select",
+                "options": [
+                  "可以合入",
+                  "补充验证",
+                  "需要修改"
+                ]
+              },
+              {
+                "id": "notes",
+                "label": "跟进事项",
+                "kind": "textarea"
+              }
+            ]
+          }
+        ],
+        "compute": {
+          "label": "分析变更",
+          "inputs": [
+            {
+              "id": "range",
+              "kind": "select",
+              "label": "版本区间",
+              "options": [
+                "0.20.1 → 0.20.2",
+                "0.19.2 → 0.20.2"
+              ],
+              "required": true
+            },
+            {
+              "id": "scope",
+              "kind": "select",
+              "label": "文件范围",
+              "options": [
+                "全部",
+                "排除测试",
+                "仅看测试",
+                "仅看净增加",
+                "仅看净减少",
+                "仅看等量修改"
+              ],
+              "required": true
+            },
+            {
+              "id": "minimum",
+              "kind": "number",
+              "label": "最少变更行数",
+              "min": 0,
+              "integer": true,
+              "required": true
+            }
+          ],
+          "defaults": {
+            "range": "0.20.1 → 0.20.2",
+            "scope": "全部",
+            "minimum": 0
+          },
+          "onOpen": true
+        }
+      }
+    ]
+  }
+}

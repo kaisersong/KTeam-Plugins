@@ -1,0 +1,23 @@
+name: Official plugins
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  packages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node --check scripts/release.mjs && npm test
+      - run: npm run build -- brief nebula
+      - name: Check public file changes against pinned commits
+        run: |
+          git init -q "$RUNNER_TEMP/kteam-tags"
+          git -C "$RUNNER_TEMP/kteam-tags" fetch --depth=1 --no-tags https://github.com/kaisersong/KTeam.git \
+            refs/tags/v0.19.2:refs/tags/v0.19.2 refs/tags/v0.20.1:refs/tags/v0.20.1 refs/tags/v0.20.2:refs/tags/v0.20.2
+          npm run verify:review -- "$RUNNER_TEMP/kteam-tags"

@@ -1,0 +1,103 @@
+namespace review
+
+@derive(std.Json)
+priv struct Options { range: str, scope: str, minimum: u64 }
+
+@derive(std.Json)
+priv struct Delta { range: str, file: str, added: u64, removed: u64 }
+
+@derive(std.Json)
+priv struct Request { abi: u64, view: str, values: Options, rows: Vec<Delta> }
+
+@derive(std.Json)
+priv struct Change {
+    name: str
+    area: str
+    added: u64
+    removed: u64
+    total: u64
+    file: str
+}
+
+@derive(std.Json)
+priv struct ResultPage { rows: Vec<Change>, message: str }
+
+priv fn area(path: str) -> str {
+    if path.starts_with("desktop/renderer/") { return "桌面界面" }
+    if path.starts_with("desktop/") { return "桌面接入" }
+    if path.starts_with("src/") { return "应用服务" }
+    if path.starts_with("tests/") || path.starts_with("scripts/") { return "验证" }
+    if path.starts_with("runtime-core/") { return "运行时" }
+    if path.ends_with(".md") { return "文档" }
+    "其他"
+}
+
+priv fn analyze(data: Vec<Delta>, args: Options) -> ResultPage {
+    let rows: Vec<Change> = []
+    let biggest: u64 = 0
+    let focus = ""
+    for delta in data {
+        if delta.range != args.range { continue }
+        let test_file = delta.file.starts_with("tests/") || delta.file.contains(".test.")
+        if test_file && args.scope == "排除测试" { continue }
+        if !test_file && args.scope == "仅看测试" { continue }
+        let added = delta.added
+        let removed = delta.removed
+        if args.scope == "仅看净增加" && added <= removed { continue }
+        if args.scope == "仅看净减少" && added >= removed { continue }
+        if args.scope == "仅看等量修改" && (added != removed || added == 0) { continue }
+        let total = added + removed
+        if total < args.minimum { continue }
+        let name = std.path.file_name(delta.file) ?? delta.file.clone()
+        if rows.is_empty() || biggest < total {
+            biggest = total
+            focus = name.clone()
+        }
+        rows.push(Change {name, area: area(delta.file), added, removed, total, file: delta.file.clone()})
+    }
+    let message = if rows.is_empty() {
+        "没有符合条件的文件，试试降低最少变更行数或扩大范围。"
+    } else {
+        "本轮分析中改动最多的是 $focus，共 $biggest 行。"
+    }
+    ResultPage { rows, message }
+}
+
+@export("kteam_run_v1")
+pub fn kteam_run_v1(input: [u8], mut output: [u8]) -> u32 {
+    let req = std.json.decode_bytes<Request>(input) ?? return 0
+    if req.abi != 1 || req.view != "review" { return 0 }
+    let scope = req.values.scope
+    if scope != "全部" && scope != "排除测试" && scope != "仅看测试" && scope != "仅看净增加" && scope != "仅看净减少" && scope != "仅看等量修改" { return 0 }
+    let text = std.json.encode(analyze(req.rows, req.values))
+    if text.len() > output.len() { return 0 }
+    for i in 0..text.len() { output[i] = text.byte(i) }
+    text.len().to_u32()
+}
+
+test "range, test scope, inclusive threshold and empty result" {
+    let changes: Vec<Delta> = [
+        Delta {range: "A", file: "desktop/renderer/src/视图.tsx", added: 6, removed: 3},
+        Delta {range: "A", file: "tests/page.test.ts", added: 15, removed: 1},
+        Delta {range: "B", file: "src/service/worker.ts", added: 110, removed: 2},
+    ]
+    let pages = analyze(changes, Options { range: "A", scope: "全部", minimum: 9 })
+    assert pages.rows.len() == 2 && pages.message.contains("page.test.ts")
+    assert pages.rows[0].name == "视图.tsx" && pages.rows[0].area == "桌面界面"
+    assert pages.rows[0].total == 9
+    assert analyze(changes, Options {range: "A", scope: "仅看测试", minimum: 9}).rows.len() == 1
+    assert analyze(changes, Options {range: "A", scope: "排除测试", minimum: 10}).rows.is_empty()
+    assert analyze(changes, Options {range: "B", scope: "全部", minimum: 0}).rows.len() == 1
+}
+
+test "isolates net additions, removals and balanced edits" {
+    let changes: Vec<Delta> = [
+        Delta {range: "A", file: "first", added: 1, removed: 1},
+        Delta {range: "A", file: "second", added: 3, removed: 8},
+        Delta {range: "A", file: "third", added: 7, removed: 0},
+        Delta {range: "A", file: "rename", added: 0, removed: 0},
+    ]
+    assert analyze(changes, Options {range: "A", scope: "仅看净增加", minimum: 0}).rows[0].file == "third"
+    assert analyze(changes, Options {range: "A", scope: "仅看净减少", minimum: 0}).rows[0].file == "second"
+    assert analyze(changes, Options {range: "A", scope: "仅看等量修改", minimum: 0}).rows.len() == 1
+}

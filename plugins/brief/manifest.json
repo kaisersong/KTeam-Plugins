@@ -1,0 +1,118 @@
+{
+  "manifestVersion": 2,
+  "hostApi": 1,
+  "id": "kteam.brief",
+  "name": "简报",
+  "version": "1.1.0",
+  "provider": {
+    "kind": "host",
+    "contract": "assistant.brief.v1"
+  },
+  "actions": [
+    {
+      "id": "read",
+      "operation": "brief_today",
+      "effect": "read"
+    }
+  ],
+  "contributes": {
+    "views": [
+      {
+        "id": "today",
+        "title": "简报",
+        "read": "read",
+        "workspace": {
+          "kind": "agenda",
+          "tabs": [
+            {
+              "title": "今天",
+              "blocks": [
+                {
+                  "kind": "urgent",
+                  "title": "优先处理",
+                  "limit": 5,
+                  "order": "deadline"
+                },
+                {
+                  "kind": "next",
+                  "title": "接下来的安排",
+                  "limit": 8,
+                  "order": "source"
+                }
+              ]
+            },
+            {
+              "title": "盯办与团队",
+              "blocks": [
+                {
+                  "kind": "watches"
+                },
+                {
+                  "kind": "team",
+                  "title": "团队事项"
+                }
+              ]
+            },
+            {
+              "title": "往期简报",
+              "blocks": [
+                {
+                  "kind": "history",
+                  "title": "简报记录",
+                  "slots": [
+                    "morning",
+                    "midday",
+                    "evening"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "简报安排",
+              "blocks": [
+                {
+                  "kind": "settings"
+                }
+              ]
+            }
+          ],
+          "filters": [
+            {
+              "title": "全部",
+              "match": "all"
+            },
+            {
+              "title": "消息",
+              "match": "message"
+            },
+            {
+              "title": "日程",
+              "match": "calendar"
+            },
+            {
+              "title": "邮件",
+              "match": "mail"
+            }
+          ],
+          "fields": [
+            "source",
+            "deadline",
+            "reason",
+            "detail"
+          ],
+          "empty": "当前没有符合条件的事项。可以切换筛选，或在「简报安排」中检查读取来源。"
+        }
+      }
+    ],
+    "menus": [
+      {
+        "id": "today",
+        "slot": "bot.header",
+        "title": "简报",
+        "icon": "newspaper",
+        "view": "today",
+        "presentation": "dialog"
+      }
+    ]
+  }
+}
